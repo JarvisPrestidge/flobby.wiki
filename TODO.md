@@ -1,7 +1,7 @@
 Welcome to the electro wiki!
 
 # TODO
-- [ ] Integrate `electron-builder`
+- [x] Integrate `electron-builder`
 - [ ] Add initial name input page + ability to edit
 - [ ] Add lobby page shell
 - [ ] Break-up & clean AHK code into discrete binaries
